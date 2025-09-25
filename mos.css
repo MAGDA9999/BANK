@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    width: 99%;
+}
+.coder{
+    right: 13%;
+    bottom: 337px;
+}
+nav{
+    z-index: 999999;
+}
+.emo{
+    width: 100px;
+}
+nav{
+    direction: rtl;
+}
+.demo{
+    padding-top: 33px;
+    padding-bottom: 33px;
+    padding-right: 70px;
+    padding-left: 70px;
+    background-color: #f5ebebc0;
+    position: relative;
+    top: 330px;
+}
+.reno{
+    background-color: #1e1e1e;
+    
+}
+.lelo{
+    background-color: #2e2e2e;
+}
+.emoo{
+    background-color: black;
+    padding: 8px;
+    padding-bottom: 25px;
+}
